@@ -32,3 +32,5 @@ sudo node server.js &
 sudo botui &
 ```
 Note for Non-Linux Users: "&" runs the command on the left as a background task, the same as the SD writer script.
+
+- Zachary
