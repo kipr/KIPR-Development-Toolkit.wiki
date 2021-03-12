@@ -1,1 +1,0 @@
-This is for any information on software
