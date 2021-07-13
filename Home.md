@@ -5,9 +5,15 @@ The best place to start when searching for information is the Wombat Developer M
 
 https://github.com/kipr/KIPR-Development-Toolkit/blob/master/Docs/WombatDevManual.pdf
 
+***
+
+
+
 The Docs folder also contains tutorials, pinouts, and other relavent information:
 
 https://github.com/kipr/KIPR-Development-Toolkit/tree/master/Docs
+
+***
 
 The Wiki for KIPR Software is here: https://github.com/kipr/botui/wiki
 
